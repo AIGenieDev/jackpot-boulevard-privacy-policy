@@ -18,21 +18,31 @@ a{color:#8a1457}
 <main>
 <h1>Privacy Policy</h1>
 <p><strong>Jackpot Boulevard Casino Slots</strong> (package name: com.luminexra.slot)</p>
-<p class="date">Last updated: December 27, 2026</p>
+<p class="date">Last updated: December 29, 2026</p>
 
 <p>This policy explains how Jackpot Boulevard Casino Slots ("the game"), a game for Android TV and Google TV published by Luminexra ("we"), handles information.</p>
 
 <h2>Summary</h2>
-<p>We do not collect, receive, sell or share any personal information. The game has no account or sign-in, no ads, no analytics and no in-app purchases.</p>
+<p>The game has a public world leaderboard and keeps an online copy of your progress, so that both survive a reinstall. For this it sends a game name, scores, progress and a code made from your TV's ID to our database at Google Firebase. You can switch this off at any time in Settings &gt; Online. We do not sell information, and the game has no ads and no analytics. You never need to give your real name or email address. The game offers one optional purchase, Ultra, which is handled entirely by Google Play.</p>
 
 <h2>Information stored on your TV</h2>
 <p>The game saves the following on your device so that you can continue where you left off:</p>
 <ul>
 <li>game progress, such as coins, level, statistics, collections and unfinished bonuses;</li>
-<li>player profiles, which use a picture chosen in the game and not a real name;</li>
+<li>player profiles, with a picture and a game name;</li>
 <li>settings, such as volume, picture quality, the TV model used to choose that quality, and a pairing code for the phone remote.</li>
 </ul>
-<p>We have no access to this information.</p>
+
+<h2>Information sent online</h2>
+<p>While Settings &gt; Online is on, which it is by default, the game sends the following to our database, which runs on Google Firebase (Firebase Authentication and Cloud Firestore):</p>
+<ul>
+<li><strong>World leaderboard (public):</strong> each player's game name, picture, level and total coins won, with the time of the last update. Every player of the game can see these. New players are given a made-up name. If you change it, please do not use your real name.</li>
+<li><strong>Online copy of your progress (not public):</strong> the game's saved progress, players and settings, so that they come back if the game is removed and installed again on the same TV.</li>
+<li><strong>A code for your TV:</strong> a one-way code calculated from the Android ID, a number Android gives this game on your TV. It is used to find your progress again and to make sure only your TV can change your place on the leaderboard. We do not send the Android ID itself, and the code is not shown to other players.</li>
+<li><strong>An anonymous sign-in ID:</strong> a random identifier created by Firebase. It is not linked to your name, email address or Google account.</li>
+<li><strong>Reports:</strong> if you report a name on the leaderboard, we receive that name, its leaderboard entry and your anonymous sign-in ID.</li>
+</ul>
+<p>We use this information only to run these features. As with any internet connection, Google also receives technical information such as your IP address. Google processes the information for us, in the United States, as described in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 
 <h2>Android backup</h2>
 <p>If backup is turned on for your device, Android may save a copy of the game's progress and settings to your own Google account, so it can be restored on a new device. Google provides this service under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We cannot see these backups. You can turn backup off in your device settings.</p>
@@ -41,20 +51,24 @@ a{color:#8a1457}
 <p>You can choose to use a phone as a remote or to play Party Race. The phone then opens a web page sent directly by your TV over your home network. Button presses and game information, such as scores, travel only between the phone and the TV. They do not pass through our servers or any other server on the internet.</p>
 <p>To tell phones apart, the page creates a random identifier that is not linked to you and is forgotten when you close the browser tab. The TV also sees the phone's local network address while it is connected. The TV keeps this information in memory only and does not send it to us.</p>
 
+<h2>Ultra purchase</h2>
+<p>Ultra is an optional one-time purchase that opens more machines. Google Play processes the payment under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. We never see your payment details. The game asks Google Play on your TV whether Ultra has been bought with your Google account, and saves only that yes-or-no answer on the TV so the machines stay open offline. Purchases do not pass through any server of ours. As the seller, we can see order records, such as the order number, date and country, in our Google Play developer account.</p>
+
 <h2>Permissions</h2>
-<p>The game uses the Internet permission (android.permission.INTERNET) only for the phone remote and Party Race described above.</p>
+<p>The game uses the Internet permission (android.permission.INTERNET) for the world leaderboard, the online copy of your progress, the phone remote and Party Race, and the network state permission (android.permission.ACCESS_NETWORK_STATE) to know when the TV is connected. The Google Play billing permission (com.android.vending.BILLING) is used only for the Ultra purchase.</p>
 
 <h2>Third parties</h2>
-<p>The game contains no advertising, analytics or tracking services, and we do not share data with third parties. Google Play, which distributes the game, handles information under Google's own privacy policy.</p>
+<p>The game contains no advertising, analytics or tracking services. Google Firebase stores the online information for us as a service provider; we do not share it with anyone else, apart from the leaderboard, which is public. Google Play, which distributes the game, handles information under Google's own privacy policy.</p>
 
 <h2>Keeping and deleting your information</h2>
-<p>Game data stays on your TV until you clear the game's data in the device settings or uninstall the game. A backup in your Google account can be managed or deleted through that account.</p>
+<p>Switching off Settings &gt; Online deletes your leaderboard entries, the online copy of your progress and your TV's code from our database. If the TV has no connection at that moment, the game tries again the next time it is opened. If the game was installed more than once, a record linking an earlier anonymous sign-in ID to your TV's code can remain; email us to have it deleted. Uninstalling the game does not delete the online information, because it is kept so you can return. To have it deleted after uninstalling, or to have a report or the anonymous sign-in ID deleted, email us with your game name and approximate score.</p>
+<p>Game data on your TV stays there until you clear the game's data in the device settings or uninstall the game. A backup in your Google account can be managed or deleted through that account.</p>
 
 <h2>Security</h2>
-<p>Game data is kept in the game's private storage on your device. The phone remote works only within your local network and requires the code shown on your TV.</p>
+<p>Game data is kept in the game's private storage on your device. Online information is encrypted while it is sent and when it is stored, and access rules let only your TV change its leaderboard entries. The phone remote works only within your local network and requires the code shown on your TV.</p>
 
 <h2>Adults only</h2>
-<p>The game contains simulated gambling and is intended for adults aged 18 and over. It does not offer real money gambling or prizes of real value. It is not directed to children, and we do not knowingly collect information from anyone, including children.</p>
+<p>The game contains simulated gambling and is intended for adults aged 18 and over. It does not offer real money gambling or prizes of real value. It is not directed to children, and we do not knowingly collect information from children.</p>
 
 <h2>Changes to this policy</h2>
 <p>If the game's features or data practices change, we will update this page and the date above.</p>
