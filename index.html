@@ -37,6 +37,7 @@ a{color:#8a1457}
 <p>While Settings &gt; Online is on, which it is by default, the game sends the following to our database, which runs on Google Firebase (Firebase Authentication and Cloud Firestore):</p>
 <ul>
 <li><strong>World leaderboard (public):</strong> each player's game name, picture, level and total coins won, with the time of the last update. Every player of the game can see these. New players are given a made-up name. If you change it, please do not use your real name.</li>
+<li><strong>Winner news (public):</strong> each player's latest jackpot or very big win: the game name, picture, machine, prize and number of coins, and when it was sent. It is shown to other players in the lobby. The coins are play money.</li>
 <li><strong>Online copy of your progress (not public):</strong> the game's saved progress, players and settings, so that they come back if the game is removed and installed again on the same TV.</li>
 <li><strong>A code for your TV:</strong> a one-way code calculated from the Android ID, a number Android gives this game on your TV. It is used to find your progress again and to make sure only your TV can change your place on the leaderboard. We do not send the Android ID itself, and the code is not shown to other players.</li>
 <li><strong>An anonymous sign-in ID:</strong> a random identifier created by Firebase. It is not linked to your name, email address or Google account.</li>
